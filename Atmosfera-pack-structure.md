@@ -27,7 +27,7 @@
 |assets/atmosfera/sounds/ambient/\<subfolder\> | Folder, ambient sound assets in Vorbis format go here|
 |assets/atmosfera/sounds/music/definitions/\<definition\>.json | JSON formatted file, music category conditions|
 |assets/atmosfera/sounds/music/\<subfolder\> | Folder, music assets in Vorbis format go here|
-|assets/atmosfera/sounds.json | [JSON formatted file](wiki/sounds.json-structure), defines location and category association for sound|
+|assets/atmosfera/sounds.json | [JSON formatted file](sounds.json-structure), defines location and category association for sound|
 |assets/minecraft | Folder, assets here should replace minecrafts|
 |pack.mcmeta | JSON formatted file, describes intended version, adds description to your pack|
 |pack.png | PNG file, Atmosfera pack picture (optional)|
