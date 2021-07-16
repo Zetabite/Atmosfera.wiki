@@ -23,9 +23,9 @@
 |Folder/File |Explanation  |
 --- | ---
 |assets/atmosfera/lang/\<lang\>.json | JSON formatted file, translation file for subtitles and ingame text|
-|assets/atmosfera/sounds/ambient/definitions/\<definition\>.json | [JSON formatted file](conditions JSON), ambient sound category conditions|
+|assets/atmosfera/sounds/ambient/definitions/\<definition\>.json | [JSON formatted file](conditions-JSON), ambient sound category conditions|
 |assets/atmosfera/sounds/ambient/\<subfolder\> | Folder, ambient sound assets in Vorbis format go here|
-|assets/atmosfera/sounds/music/definitions/\<definition\>.json | [JSON formatted file](conditions JSON), music category conditions|
+|assets/atmosfera/sounds/music/definitions/\<definition\>.json | [JSON formatted file](conditions-JSON), music category conditions|
 |assets/atmosfera/sounds/music/\<subfolder\> | Folder, music assets in Vorbis format go here|
 |assets/atmosfera/sounds.json | [JSON formatted file](sounds.json-structure), defines location and category association for sound|
 |assets/minecraft | Folder, assets here should replace minecrafts|
