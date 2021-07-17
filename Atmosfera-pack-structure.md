@@ -1,3 +1,4 @@
+## The Structure
 ```
 <pack name/archive>
 ├── assets
@@ -20,6 +21,7 @@
 ├── pack.mcmeta
 └── pack.png
 ```
+## Usage
 |Folder/File |Explanation  |
 --- | ---
 |assets/atmosfera/lang/\<lang\>.json | JSON formatted file, translation file for subtitles and ingame text|
