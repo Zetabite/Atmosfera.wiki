@@ -1,6 +1,6 @@
 The sound events of both built-in packs [support](#supported) the blocks and biomes of various world generation mods.
 
-### Dungeons
+## Dungeons
 * The pack provides a selection of assets from [Minecraft Dungeons] for a more suitable and immersive ambience.
 * The ambient soundscape consists of 28 events with 65 sounds:
   * Cave: Cave echoes
@@ -40,7 +40,7 @@ The sound events of both built-in packs [support](#supported) the blocks and bio
   * Snowy - Lost Settlement
   * Swamp - Soggy Cave
 
-### Legacy (Deprecated)
+## Legacy (Deprecated)
 * The pack, to be archived, contains the old assets of **Atmosfera** and might be removed in a future release.
 * The soundscape consists of 14 ambient sound events with 34 sounds:
   * Desert (Daytime): The desert hums
