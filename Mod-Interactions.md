@@ -1,3 +1,13 @@
+## Dependencies
+* The [Fabric] Mod Loader, [Fabric API] and [Cloth Config API] are **required** to install and use **Atmosfera**.
+* [Mod Menu] is **recommended** to be able to configure the settings with a graphical user interface.
+
+## Complementary
+* [Presence Footsteps] is **suggested** to enhance the sound experience.
+
+## Conflicting
+* Similar ambient sound mods or data packs are **not recommended** to be used together with **Atmosfera** since the soundscapes might conflict.
+
 ## Supported Mods
 | Mod | Minecraft 1.16.5 | Minecraft 1.17 |
 | --- | :--------------: | :---: |
